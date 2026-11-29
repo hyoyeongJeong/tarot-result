@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>신비한 타로 · 나의 2027 운세</title>
+<meta name="description" content="타로냥이 봐준 2027 정미년 신년 운세">
+<meta property="og:title" content="신비한 타로 · 나의 2027 운세">
+<meta property="og:description" content="타로냥이 봐준 2027 정미년 신년 운세">
+<meta name="theme-color" content="#1D1131">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap">
+<style>
+:root{
+  --night:#1D1131; --deep:#140A24; --plum:#3A2260; --violet:#7A4BC4; --gold:#F6C14A;
+  --cream:#FFF6E4; --ink:#4A1F2E; --rose:#E8708A; --lav:#F3E6FF;
+  --display:"Jua","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --body:"Gowun Dodum","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--deep)}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;color:var(--cream);font-family:var(--body);
+  background:
+    radial-gradient(1.5px 1.5px at 12% 8%,rgba(255,255,255,.8),transparent 60%),
+    radial-gradient(1px 1px at 78% 14%,rgba(255,255,255,.7),transparent 60%),
+    radial-gradient(1.5px 1.5px at 30% 30%,rgba(255,231,160,.7),transparent 60%),
+    radial-gradient(1px 1px at 88% 42%,rgba(255,255,255,.6),transparent 60%),
+    radial-gradient(1.5px 1.5px at 8% 58%,rgba(255,255,255,.6),transparent 60%),
+    radial-gradient(1px 1px at 62% 70%,rgba(255,231,160,.6),transparent 60%),
+    radial-gradient(1.5px 1.5px at 40% 88%,rgba(255,255,255,.5),transparent 60%),
+    linear-gradient(#2B1A4D,var(--night) 40%,var(--deep));
+}
+main{
+  max-width:460px;margin:0 auto;
+  padding:calc(28px + env(safe-area-inset-top,0px)) 16px calc(32px + env(safe-area-inset-bottom,0px));
+  display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center;
+}
+.hero{display:flex;flex-direction:column;align-items:center;gap:6px}
+.eyebrow{margin:0;font-family:var(--display);font-size:15px;letter-spacing:.12em;color:var(--gold)}
+h1{margin:0;font-family:var(--display);font-weight:400;font-size:44px;line-height:1.1;color:#fff;letter-spacing:.04em;text-shadow:0 4px 0 var(--ink)}
+.sub{margin:0;font-size:15px;opacity:.85}
+
+#keys{
+  margin:0;font-family:var(--display);font-weight:400;font-size:25px;line-height:1.3;color:var(--ink);
+  background:linear-gradient(#FFD964,#F6B73A);border:4px solid var(--ink);border-radius:999px;
+  box-shadow:0 5px 0 var(--ink);padding:8px 22px 10px;text-wrap:balance;
+}
+
+.spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;align-items:end}
+.spread figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.spread figure:nth-child(2){transform:translateY(-10px)}
+.slot{
+  font-family:var(--display);font-size:15px;color:#fff;background:var(--violet);
+  border:3px solid var(--ink);border-radius:999px;padding:1px 12px 3px;white-space:nowrap;
+}
+.spread img{width:100%;aspect-ratio:269/419;border-radius:10px;display:block;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+
+.readings{display:flex;flex-direction:column;gap:12px;width:100%}
+.reading{
+  background:var(--cream);color:var(--ink);border:4px solid var(--ink);border-radius:22px;
+  box-shadow:inset 0 0 0 4px var(--gold),0 6px 0 rgba(74,31,46,.55);
+  padding:16px 18px 18px;text-align:left;
+}
+.reading h3{margin:0 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--display);font-weight:400;font-size:19px;color:var(--violet)}
+.reading h3 .slot{font-size:14px}
+.reading p{margin:0;font-size:17px;line-height:1.65;font-weight:700;text-wrap:pretty;word-break:keep-all}
+
+.lucky{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;margin:0}
+.lucky div{background:var(--lav);color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:10px 6px;min-width:0}
+.lucky dt{font-size:12px;color:var(--violet);font-weight:700}
+.lucky dd{margin:2px 0 0;font-family:var(--display);font-size:18px;line-height:1.25;word-break:keep-all}
+
+.btn{
+  -webkit-appearance:none;appearance:none;cursor:pointer;width:100%;
+  font-family:var(--display);font-size:22px;color:var(--ink);
+  background:linear-gradient(#FFD964,#F6B73A);border:4px solid var(--ink);border-radius:20px;
+  box-shadow:0 6px 0 var(--ink);padding:14px 20px 16px;
+  transition:transform .08s,box-shadow .08s;
+}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.btn:disabled{opacity:.6}
+.btn:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.btn-sub{background:var(--cream);font-size:18px;padding:10px 20px 12px}
+.note{margin:-8px 0 0;font-size:13px;opacity:.75}
+footer{font-size:13px;opacity:.6}
+
+.empty{display:flex;flex-direction:column;align-items:center;gap:10px;padding:28px 18px;background:rgba(255,246,228,.08);border:2px dashed rgba(246,193,74,.5);border-radius:22px}
+.empty p{margin:0;line-height:1.6}
+.empty strong{font-family:var(--display);font-weight:400;font-size:22px;color:var(--gold)}
+
+#preview{
+  position:fixed;inset:0;z-index:10;background:rgba(10,5,20,.86);
+  display:flex;align-items:center;justify-content:center;
+  padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));
+}
+#preview[hidden]{display:none}
+.pv-box{width:100%;max-width:420px;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+.pv-box img{max-width:100%;max-height:calc(100vh - 170px);border-radius:14px;border:3px solid var(--gold);-webkit-touch-callout:default}
+.pv-box p{margin:0;font-family:var(--display);font-size:18px;color:var(--gold)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="eyebrow">2027 정미년 · 붉은 양의 해</p>
+    <h1>신비한 타로</h1>
+    <p class="sub">타로냥이 봐준 나의 신년 운세</p>
+  </header>
+
+  <section id="result" hidden style="display:contents">
+    <h2 id="keys"></h2>
+    <div class="spread" id="spread"></div>
+    <div class="readings" id="readings"></div>
+    <dl class="lucky">
+      <div><dt>행운의 아이템</dt><dd id="item"></dd></div>
+      <div><dt>행운의 색</dt><dd id="color"></dd></div>
+      <div><dt>행운의 숫자</dt><dd id="num"></dd></div>
+    </dl>
+    <button id="save" class="btn" type="button" disabled>이미지 준비 중이다냥…</button>
+    <p class="note">저장 창이 안 뜨면, 뜨는 이미지를 길게 눌러 저장하라옹</p>
+  </section>
+
+  <section id="empty" class="empty" hidden>
+    <strong>결과를 찾을 수 없다냥</strong>
+    <p>신비한 타로 부스의 결과 화면에서<br>QR을 다시 찍어보라옹</p>
+  </section>
+
+  <footer>🐾 신비한 타로 · 타로냥</footer>
+</main>
+
+<div id="preview" hidden>
+  <div class="pv-box">
+    <img id="pvImg" alt="내 타로 결과 이미지">
+    <p>이미지를 길게 눌러 사진에 저장하라옹</p>
+    <button id="pvClose" class="btn btn-sub" type="button">닫기</button>
+  </div>
+</div>
+
+<script>
+const DATA = {"slots": ["일운", "재물운", "사람운"], "items": ["따뜻한 머그컵", "노란 포스트잇", "새 볼펜", "고양이 스티커", "보라색 양말", "손난로", "귤 한 봉지", "새 다이어리", "츄르", "무선 이어폰", "텀블러", "핸드크림"], "colors": ["정미년 레드", "신비한 보라", "반짝 골드", "밤하늘 남색", "민트", "라벤더", "크림 화이트"], "cards": [{"no": 0, "name": "바보", "en": "THE FOOL", "key": "새로운 출발", "img": "cards/00.webp", "text": [["겁 없이 던진 아이디어가 올해의 대박 프로젝트가 된다냥. 일단 해보라옹!", "처음 해보는 업무도 겁먹지 말라옹. 초보의 눈이 새 길을 찾아낸다냥.", "계획표보다 발이 먼저 나가는 해다냥. 시작만 하면 반은 끝난 거다냥."], ["충동구매만 조심하면 지갑이 가벼워질 일은 없다냥. 장바구니는 하루 묵혀두라옹.", "새로 만든 통장이 행운의 씨앗이 된다냥. 첫 입금은 오늘 해두라옹.", "가볍게 시작한 작은 투자가 쏠쏠한 용돈이 된다냥. 욕심은 반만 내라옹."], ["처음 말 걸어본 옆 팀 동료가 든든한 아군이 된다냥.", "새로 들어온 신입과 의외로 죽이 척척 맞는다냥. 먼저 손 내밀어보라옹.", "우연히 같이 탄 엘리베이터에서 좋은 인연이 시작된다냥."]]}, {"no": 1, "name": "마법사", "en": "THE MAGICIAN", "key": "능력 각성", "img": "cards/01.webp", "text": [["숨겨둔 재능이 드디어 빛을 본다냥. 꼬였던 일도 술술 풀릴 거다냥.", "머릿속 아이디어가 뚝딱 현실이 된다냥. 손대는 기획마다 마법이다냥.", "새로 배운 툴 하나가 업무 시간을 반으로 줄여준다냥. 일단 배워두라옹."], ["작은 부업이나 재테크 공부가 쏠쏠한 결과를 낸다냥.", "잘하는 걸 돈으로 바꾸는 법이 보인다냥. 네 재주가 곧 자산이다냥.", "지갑을 여는 손보다 버는 손이 빠른 해다냥. 수입이 술술 들어온다냥."], ["말 한마디로 회의 분위기를 바꾸는 사람이 바로 너다냥.", "네 설명을 듣고 다들 “아하!” 한다냥. 설득의 마법이 통하는 해다냥.", "필요한 순간 딱 맞는 사람이 나타난다냥. 인맥이 마법처럼 연결된다냥."]]}, {"no": 2, "name": "여사제", "en": "THE HIGH PRIESTESS", "key": "직감", "img": "cards/02.webp", "text": [["“왠지 이게 맞을 것 같은데” 하는 느낌이 정답이다냥. 직감을 믿으라옹.", "조용히 쌓아온 공부가 결정적 순간에 빛난다냥. 아는 만큼 보인다냥.", "회의에서 아무도 못 본 디테일을 네가 잡아낸다냥. 꼼꼼함이 무기다냥."], ["조용히 모은 돈이 연말엔 깜짝 놀랄 만큼 불어 있다냥.", "이상하게 끌리지 않는 소비는 패스하라옹. 그 촉이 돈을 지켜준다냥.", "남들이 모르는 알짜 정보가 귀에 들어온다냥. 조용히 챙겨두라옹."], ["말없이 챙겨주는 동료가 있다냥. 고맙다고 한마디 해주라옹.", "누군가 너에게만 속마음을 털어놓는다냥. 들어주는 것만으로 충분하다냥.", "첫인상보다 두 번째 만남이 좋은 사람이 있다냥. 천천히 알아가라옹."]]}, {"no": 3, "name": "여황제", "en": "THE EMPRESS", "key": "풍요", "img": "cards/03.webp", "text": [["손대는 일마다 쑥쑥 자란다냥. 맡은 프로젝트가 꽃을 피운다냥.", "아이디어가 샘솟아서 메모장이 모자랄 거다냥. 하나씩 키워보라옹.", "네가 만든 결과물에 다들 감탄한다냥. 감각이 물오른 해다냥."], ["통장에 봄이 온다냥. 성과급 소식에 귀를 기울여보라옹.", "냉장고도 지갑도 든든하게 꽉 찬다냥. 나누면 더 불어난다냥.", "나를 위한 작은 사치가 오히려 복을 부른다냥. 가끔은 플렉스하라옹."], ["네 주변에 사람이 모인다냥. 점심 메뉴 결정권도 네 거다냥.", "네가 챙겨준 간식 하나가 팀 분위기를 살린다냥. 다정함이 복이다냥.", "따뜻한 사람들 사이에서 마음이 넉넉해지는 한 해다냥."]]}, {"no": 4, "name": "황제", "en": "THE EMPEROR", "key": "리더십", "img": "cards/04.webp", "text": [["올해는 네가 판을 짠다냥. 승진이나 리더 역할의 기운이 보인다냥.", "흐지부지되던 일도 네가 정리하면 척척 굴러간다냥. 결단력이 빛난다냥.", "큰 프로젝트의 키를 쥐게 된다냥. 자신 있게 방향을 정하라옹."], ["계획대로 쓰고 계획대로 모은다냥. 가계부가 칭찬해줄 거다냥.", "기초가 탄탄해서 흔들림이 없다냥. 장기 저축이 든든한 성이 된다냥.", "큰돈 쓸 일엔 원칙대로 가라옹. 꼼꼼히 따진 만큼 남는다냥."], ["믿고 따르는 후배가 생긴다냥. 커피 한 잔 사주면 완벽하다냥.", "어려운 순간에 다들 너를 찾는다냥. 듬직함이 매력 포인트다냥.", "윗사람에게 능력을 제대로 인정받는다냥. 보고는 당당하게 하라옹."]]}, {"no": 5, "name": "교황", "en": "THE HIEROPHANT", "key": "든든한 조언", "img": "cards/05.webp", "text": [["믿을 만한 선배의 조언이 막힌 일을 뚫어준다냥. 귀를 열어두라옹.", "기본에 충실할수록 결과가 좋다냥. 매뉴얼대로 해도 대박이 난다냥.", "네가 정리한 노하우가 팀의 교과서가 된다냥. 기록해두라옹."], ["검증된 방법이 정답이다냥. 유행보다 꾸준한 적금이 이긴다냥.", "돈 잘 모으는 지인의 한마디를 흘려듣지 말라옹. 그게 바로 꿀팁이다냥.", "회사 복지 제도를 꼼꼼히 챙기면 쏠쏠하다냥. 안내 메일을 다시 열어보라옹."], ["좋은 멘토를 만나는 해다냥. 궁금한 건 망설이지 말고 물어보라옹.", "네가 건넨 조언 덕분에 후배가 한 뼘 자란다냥. 너도 누군가의 스승이다냥.", "오래 알던 사람들과 관계가 더 단단해진다냥. 고마운 분께 새해 인사를 드리라옹."]]}, {"no": 6, "name": "연인", "en": "THE LOVERS", "key": "좋은 인연", "img": "cards/06.webp", "text": [["환상의 짝꿍과 협업하게 된다냥. 둘이 하면 야근도 반으로 준다냥.", "고민되던 선택지 중 마음이 가는 쪽이 정답이다냥. 설레는 일을 고르라옹.", "손발이 척척 맞는 파트너 덕분에 일이 신나게 굴러간다냥."], ["좋은 사람이 좋은 정보를 물어다 준다냥. 귀를 열어두라옹.", "함께 쓰면 더 즐거운 돈이다냥. 소중한 사람과의 여행 적금을 시작하라옹.", "선물 받을 일이 많아지는 해다냥. 받은 만큼 나누면 두 배가 된다냥."], ["연애운도 우정운도 활짝이다냥. 연말 모임엔 꼭 나가라옹!", "마음이 통하는 사람을 만난다냥. 눈 마주치면 먼저 웃어주라옹.", "서먹했던 사이가 다시 가까워진다냥. 먼저 안부를 물어보라옹."]]}, {"no": 7, "name": "전차", "en": "THE CHARIOT", "key": "전진", "img": "cards/07.webp", "text": [["밀어붙이는 힘이 최고조다냥. 미뤄둔 일정이 쭉쭉 당겨진다냥.", "승리의 기운이 보인다냥. 끝까지 액셀을 밟으라옹.", "목표를 하나 정하면 브레이크 없이 달린다냥. 마감은 걱정 말라옹."], ["목표 금액을 정하면 그대로 달성한다냥. 숫자를 크게 잡아보라옹.", "망설이던 큰 결정을 내리기 좋은 해다냥. 준비했다면 출발하라옹.", "부지런히 움직인 만큼 지갑이 두둑해진다냥. 발품이 곧 돈이다냥."], ["같은 방향을 보는 동료들과 한 팀이 된다냥. 출발이다냥!", "네 추진력에 반한 사람들이 하나둘 따라온다냥. 앞장서라옹.", "함께 목표를 이룬 동료와 평생 전우가 된다냥. 회식에서 건배하라옹."]]}, {"no": 8, "name": "힘", "en": "STRENGTH", "key": "용기", "img": "cards/08.webp", "text": [["어려운 일일수록 네가 빛난다냥. 고난도 퀘스트 클리어 예정이다냥.", "까다로운 상황도 차분하게 다독이면 술술 풀린다냥. 침착함이 힘이다냥.", "하기 싫던 일을 먼저 끝내면 나머지가 쉬워진다냥. 용기 내라옹."], ["참을성이 돈이 된다냥. 끝까지 버티는 쪽이 이긴다냥.", "흔들리는 시장에도 꿋꿋하면 웃게 된다냥. 멘탈이 곧 수익률이다냥.", "용기 내서 물어본 할인 하나가 쏠쏠한 이득이 된다냥. 일단 물어보라옹."], ["부드럽게 말해도 다들 네 말을 듣는다냥. 그게 진짜 힘이다냥.", "까칠한 사람도 네 앞에선 순한 양이 된다냥. 정미년답다냥.", "힘들어하는 동료의 손을 잡아주면 평생 고마워할 거다냥."]]}, {"no": 9, "name": "은둔자", "en": "THE HERMIT", "key": "깊은 통찰", "img": "cards/09.webp", "text": [["혼자 집중하는 시간에 최고의 아이디어가 나온다냥. 방해 금지 모드를 켜라옹.", "한 분야를 깊게 파면 누구도 따라올 수 없는 전문가가 된다냥.", "급할수록 한 걸음 물러나서 보라옹. 답이 등불처럼 환해진다냥."], ["남들 따라 사지 말고 스스로 공부하라옹. 그게 제일 확실한 수익이다냥.", "조용히 아껴둔 돈이 꼭 필요한 순간에 빛을 발한다냥.", "불필요한 구독을 정리하면 숨은 돈이 나온다냥. 앱 목록을 살펴보라옹."], ["많은 사람보다 깊은 한 사람이 큰 힘이 된다냥. 진짜 친구를 아끼라옹.", "네 이야기를 진지하게 들어주는 사람을 만난다냥. 마음을 열어보라옹.", "혼자만의 시간이 오히려 관계를 더 좋게 만든다냥. 충전도 실력이다냥."]]}, {"no": 10, "name": "운명의 수레바퀴", "en": "WHEEL OF FORTUNE", "key": "행운의 반전", "img": "cards/10.webp", "text": [["막혀 있던 일이 어느 날 갑자기 술술 풀린다냥. 타이밍이 온다냥.", "생각지 못한 기회가 굴러들어온다냥. 오는 공은 일단 받아보라옹.", "올해는 흐름을 타는 사람이 이긴다냥. 변화에 몸을 맡겨보라옹."], ["뜻밖의 보너스 기운이 있다냥. 오늘 경품 추첨도 기대해보라옹!", "잊고 있던 돈이 돌아온다냥. 오래된 계좌나 포인트를 확인해보라옹.", "돌고 돌던 돈이 드디어 네 쪽으로 굴러온다냥. 받을 준비만 하면 된다냥."], ["오랜만에 연락 온 사람이 좋은 기회를 가져온다냥.", "우연히 다시 만난 인연이 한 해의 행운이 된다냥. 반갑게 인사하라옹.", "돌고 돌아 결국 좋은 사람들이 네 곁에 남는다냥."]]}, {"no": 11, "name": "정의", "en": "JUSTICE", "key": "공정한 보상", "img": "cards/11.webp", "text": [["열심히 한 만큼 정확하게 인정받는 해다냥. 땀은 배신하지 않는다냥.", "복잡하게 얽힌 문제도 네가 정리하면 깔끔해진다냥. 판단력이 빛난다냥.", "미뤄둔 결정을 명확하게 내릴 때다냥. 원칙대로 가면 길이 보인다냥."], ["받아야 할 몫을 제대로 챙기는 해다냥. 평가 시즌엔 성과 자료를 준비하라옹.", "빌려준 돈이나 받을 돈이 깔끔하게 돌아온다냥. 정산의 해다냥.", "영수증 정리를 잘해두면 연말정산에서 웃는다냥. 꼼꼼함이 돈이다냥."], ["공정한 네 태도에 신뢰가 쌓인다냥. 다들 너를 믿고 의지한다냥.", "오해가 있던 사이도 솔직하게 이야기하면 말끔히 풀린다냥.", "주는 만큼 받는 건강한 관계가 이어진다냥. 마음도 공평하게 나누라옹."]]}, {"no": 12, "name": "매달린 사람", "en": "THE HANGED MAN", "key": "새로운 시선", "img": "cards/12.webp", "text": [["거꾸로 생각한 아이디어가 정답이 된다냥. 시선을 뒤집어보라옹.", "잠깐 멈춘 것 같아도 다 준비 기간이다냥. 기다린 만큼 크게 뛴다냥.", "당연하던 방식을 의심하는 순간 업무 효율이 확 올라간다냥."], ["서두르지 않는 돈이 크게 자란다냥. 조급함만 내려놓으면 된다냥.", "사고 싶던 걸 한 달만 미뤄보라옹. 생각보다 많이 남는다냥.", "남들과 반대로 움직였더니 이득을 본다냥. 너만의 기준을 믿으라옹."], ["상대 입장에서 한 번 더 생각하면 꼬인 관계가 풀린다냥.", "양보한 줄 알았는데 결국 네가 얻는 게 더 많다냥. 여유를 가지라옹.", "의외의 사람에게서 큰 배움을 얻는다냥. 편견은 거꾸로 매달아두라옹."]]}, {"no": 14, "name": "절제", "en": "TEMPERANCE", "key": "균형", "img": "cards/14.webp", "text": [["일과 쉼의 밸런스가 딱 맞는 해다냥. 칼퇴하는데 성과도 좋다냥.", "서로 다른 의견을 잘 섞어서 최고의 결론을 낸다냥. 네가 조율의 달인이다냥.", "무리하지 않고 꾸준히 가는 페이스가 결국 1등이다냥."], ["쓰는 돈과 모으는 돈의 비율이 황금비다냥. 지금처럼만 하라옹.", "적당히 아끼고 적당히 즐기는 게 정답이다냥. 스트레스 없는 저축이다냥.", "여러 곳에 나눠 담은 돈이 안정적으로 불어난다냥. 분산이 답이다냥."], ["누구와도 잘 어울리는 네가 팀의 윤활유다냥. 다들 너를 좋아한다냥.", "다툼이 생겨도 네가 중간에서 부드럽게 풀어준다냥. 평화 지킴이다냥.", "적당한 거리를 지키는 관계가 오래간다냥. 서로 편안한 한 해다냥."]]}, {"no": 15, "name": "악마", "en": "THE DEVIL", "key": "치명적 매력", "img": "cards/15.webp", "text": [["한번 빠지면 헤어나올 수 없는 일을 만난다냥. 몰입이 엄청난 결과를 낸다냥.", "욕심을 내도 좋은 해다냥. 탐나는 프로젝트엔 먼저 손을 들라옹.", "네 열정이 주변까지 불태운다냥. 다만 야근 중독은 조심하라옹."], ["돈을 끌어당기는 매력이 넘친다냥. 다만 지름신은 멀리하라옹.", "갖고 싶은 게 확실하면 모으는 힘도 세진다냥. 목표 사진을 붙여두라옹.", "“오늘만 산다”는 유혹을 이기면 연말에 크게 웃는다냥. 결제 버튼 앞에서 세 번 참으라옹."], ["사람을 끌어당기는 치명적인 매력이 생긴다냥. 인기 폭발 예감이다냥.", "한번 친해지면 헤어나올 수 없는 사람이 너다냥. 다들 네 팬이 된다냥.", "거절 못 하는 부탁은 조금 줄여보라옹. 그래야 진짜 내 사람이 보인다냥."]]}, {"no": 16, "name": "탑", "en": "THE TOWER", "key": "대변신", "img": "cards/16.webp", "text": [["낡은 방식을 확 뒤집을 기회가 온다냥. 판을 바꾸는 주인공이 너다냥.", "갑작스러운 변화가 알고 보면 기회의 문이다냥. 당황하지 말고 올라타라옹.", "번쩍하는 아이디어가 프로젝트를 통째로 살린다냥. 영감을 놓치지 말라옹."], ["새는 돈 구멍을 시원하게 정리하는 해다냥. 대청소 후엔 돈이 쌓인다냥.", "소비 습관을 확 바꾸면 통장이 몰라보게 달라진다냥. 리셋 버튼을 누르라옹.", "뜻밖의 큰 수입이 번개처럼 찾아온다냥. 들뜨지 말고 차분히 챙기라옹."], ["묵은 오해가 한 번에 풀리는 사건이 생긴다냥. 속이 시원해질 거다냥.", "새로운 환경에서 새로운 인연이 쏟아진다냥. 낯선 자리도 즐기라옹.", "겉치레를 걷어내니 진짜 내 편이 보인다냥. 그 사람들을 아끼라옹."]]}, {"no": 17, "name": "별", "en": "THE STAR", "key": "희망", "img": "cards/17.webp", "text": [["오래 꿈꾸던 일에 한 발짝 다가선다냥. 반짝반짝 빛날 거다냥.", "지친 프로젝트에 다시 불이 켜진다냥. 포기하지 않길 잘했다냥.", "네가 그린 큰 그림에 다들 설렌다냥. 꿈을 크게 말해보라옹."], ["조금씩 쌓은 게 별처럼 반짝인다냥. 적금 만기가 기다려진다냥.", "소원 목록 하나를 이룰 만큼의 돈이 모인다냥. 지금 적어두라옹.", "작은 행운이 별똥별처럼 연달아 떨어진다냥. 쿠폰함을 확인해보라옹."], ["네 덕분에 힘을 얻는 사람이 많다냥. 너는 누군가의 별이다냥.", "힘든 날 건넨 응원 한마디가 오래도록 기억된다냥.", "같은 꿈을 꾸는 사람을 만난다냥. 함께라면 더 멀리 간다냥."]]}, {"no": 18, "name": "달", "en": "THE MOON", "key": "상상력", "img": "cards/18.webp", "text": [["꿈에서 본 장면이 대박 아이디어가 된다냥. 머리맡에 메모장을 두라옹.", "엉뚱한 상상이 오히려 채택되는 해다냥. 회의에서 망설이지 말고 말해보라옹.", "애매한 상황일수록 차근차근 확인하라옹. 안개가 걷히면 길이 보인다냥."], ["확실하지 않은 투자 이야기는 한 박자 쉬어가라옹. 그래야 돈이 지켜진다냥.", "감성을 채워주는 소비가 기분도 운도 함께 올려준다냥. 나를 위한 선물을 하라옹.", "달이 차오르듯 통장도 조금씩 차오른다냥. 보름달 뜨는 날 저축을 해보라옹."], ["말하지 않아도 마음을 알아주는 사람이 나타난다냥.", "낯가리던 사람과 늦은 밤 대화로 확 가까워진다냥. 진심이 통한다냥.", "소문보다 직접 본 모습을 믿으라옹. 좋은 사람을 알아보게 된다냥."]]}, {"no": 19, "name": "태양", "en": "THE SUN", "key": "성공", "img": "cards/19.webp", "text": [["올해의 주인공은 너다냥! 결과물마다 박수를 받는다냥.", "하는 일마다 결과가 선명하게 보인다냥. 자신감 있게 발표하라옹.", "네 아이디어가 올해 회사의 대표 성과가 된다냥. 어깨 쫙 펴라옹."], ["햇살처럼 따뜻한 수입이 들어온다냥. 연봉 협상 땐 당당하라옹.", "쨍하고 해 뜰 날이 온다냥. 통장 잔고 보는 재미가 쏠쏠하다냥.", "좋은 일이 겹쳐서 축하할 일이 많다냥. 한턱낼 준비를 해두라옹."], ["웃음이 끊이지 않는 한 해다냥. 네가 웃으면 팀도 웃는다냥.", "밝은 에너지에 사람들이 모여든다냥. 어딜 가도 분위기 메이커다냥.", "가족과 친구 모두에게 기쁜 소식을 전하게 된다냥."]]}, {"no": 20, "name": "심판", "en": "JUDGEMENT", "key": "재도약", "img": "cards/20.webp", "text": [["한번 미뤄둔 꿈에 다시 도전할 때다냥. 이번엔 꼭 된다냥.", "그동안의 노력이 한꺼번에 평가받는다냥. 좋은 소식이 울려 퍼진다냥.", "잠들어 있던 프로젝트가 화려하게 부활한다냥. 서랍 속 기획서를 꺼내보라옹."], ["예전에 뿌린 씨앗이 돈이 되어 돌아온다냥. 수확의 해다냥.", "묵혀둔 물건을 팔면 의외의 용돈이 생긴다냥. 중고 거래를 해보라옹.", "지난해 놓친 기회가 다시 찾아온다냥. 이번엔 망설이지 말고 잡으라옹."], ["연락이 끊겼던 사람과 반가운 재회를 한다냥. 먼저 연락해보라옹.", "네 진가를 다시 알아보는 사람이 생긴다냥. 기대해도 좋다냥.", "지난 인연을 정리하고 새 인연을 맞이하는 해다냥. 마음이 가벼워진다냥."]]}, {"no": 21, "name": "세계", "en": "THE WORLD", "key": "완성", "img": "cards/21.webp", "text": [["벌여둔 일들이 깔끔하게 마무리된다냥. 성취감 만렙이다냥.", "큰 목표 하나를 완주하는 해다냥. 결승선에서 박수를 받을 거다냥.", "해외나 다른 부서와의 협업에서 큰 성과를 낸다냥. 무대가 넓어진다냥."], ["여행 적금이 꽉 찬다냥. 먼 곳으로 떠날 기회가 온다냥.", "목표했던 금액에 딱 도달한다냥. 퍼즐의 마지막 조각을 맞추는 해다냥.", "해외 직구나 여행에서 알뜰한 득템을 한다냥. 세계가 네 쇼핑몰이다냥."], ["어디를 가도 환영받는다냥. 네 편이 세계 곳곳에 있다냥.", "새로운 문화를 가진 사람과 좋은 친구가 된다냥. 시야가 넓어진다냥.", "한 해를 함께한 사람들과 뿌듯하게 마무리한다냥. 고마움을 전하라옹."]]}]};
+</script>
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+
+// 주소 형식: #1/카드번호.카드번호.카드번호/문구번호 3자리/아이템.색.숫자  (예: #1/3.2.5/021/0.6.42)
+function parse(hash) {
+  const m = /^#1\/(\d{1,2})\.(\d{1,2})\.(\d{1,2})\/([0-2])([0-2])([0-2])\/(\d{1,2})\.(\d{1,2})\.(\d{1,2})$/.exec(hash || '');
+  if (!m) return null;
+  const cards = [m[1], m[2], m[3]].map(n => DATA.cards.find(c => c.no === +n));
+  if (cards.some(c => !c)) return null;
+  const ph = [+m[4], +m[5], +m[6]];
+  const item = DATA.items[+m[7]], color = DATA.colors[+m[8]], num = +m[9];
+  if (item == null || color == null || !(num >= 1 && num <= 99)) return null;
+  return { cards, lines: cards.map((c, i) => c.text[i][ph[i]]), item, color, num };
+}
+
+const r = parse(location.hash);
+if (!r) { $('empty').hidden = false; return; }
+$('result').hidden = false;
+
+// ── 화면 ──
+$('keys').textContent = r.cards.map(c => c.key).join(' · ');
+r.cards.forEach((c, i) => {
+  const f = document.createElement('figure');
+  const s = document.createElement('span'); s.className = 'slot'; s.textContent = DATA.slots[i];
+  const img = new Image(); img.src = c.img; img.alt = `${c.name} (${c.en})`; img.decoding = 'async';
+  f.append(s, img); $('spread').append(f);
+
+  const a = document.createElement('article'); a.className = 'reading';
+  const h = document.createElement('h3');
+  const hs = document.createElement('span'); hs.className = 'slot'; hs.textContent = DATA.slots[i];
+  h.append(hs, document.createTextNode(`${c.name} · ${c.key}`));
+  const p = document.createElement('p'); p.textContent = r.lines[i];
+  a.append(h, p); $('readings').append(a);
+});
+$('item').textContent = r.item; $('color').textContent = r.color; $('num').textContent = String(r.num);
+
+// ── 저장용 이미지 (1080 × 1920) ──
+const W = 1080, H = 1920;
+const FD = 'Jua, "Apple SD Gothic Neo", sans-serif', FB = '"Gowun Dodum", "Apple SD Gothic Neo", sans-serif';
+function rr(g, x, y, w, h, rad) { g.beginPath(); g.moveTo(x + rad, y); g.arcTo(x + w, y, x + w, y + h, rad); g.arcTo(x + w, y + h, x, y + h, rad); g.arcTo(x, y + h, x, y, rad); g.arcTo(x, y, x + w, y, rad); g.closePath(); }
+function fit(g, text, font, size, maxW) { let s = size; g.font = `${s}px ${font}`; while (g.measureText(text).width > maxW && s > 12) { s -= 1; g.font = `${s}px ${font}`; } return s; }
+function wrap(g, text, maxW) {
+  const out = []; let line = '';
+  for (const word of text.split(' ')) {
+    const t = line ? line + ' ' + word : word;
+    if (g.measureText(t).width <= maxW) { line = t; continue; }
+    if (line) out.push(line);
+    line = '';
+    for (const ch of word) { if (g.measureText(line + ch).width > maxW && line) { out.push(line); line = ch; } else line += ch; }
+  }
+  if (line) out.push(line);
+  return out;
+}
+function pill(g, text, cx, cy, size) {
+  g.font = `${size}px ${FD}`; const w = g.measureText(text).width + size * 1.3, h = size * 1.55;
+  rr(g, cx - w / 2, cy - h / 2, w, h, h / 2); g.fillStyle = '#7A4BC4'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#4A1F2E'; g.stroke();
+  g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, cx, cy + 1);
+}
+const loadImg = src => new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src; });
+
+async function render() {
+  const imgs = await Promise.all(r.cards.map(c => loadImg(c.img)));
+
+  // 1차: 글자 줄 수를 재서 전체 높이를 정한다 (문구가 길면 이미지가 세로로 길어진다)
+  const cw = 280, ch = Math.round(cw * 419 / 269), gap = 44, x0 = (W - (cw * 3 + gap * 2)) / 2, cy0 = 430;
+  const px = 70, pw = W - px * 2, tx = px + 46, tw = pw - 92, lh = 54;
+  const mg = document.createElement('canvas').getContext('2d');
+  const keys = r.cards.map(c => c.key).join(' · ');
+  const ks = fit(mg, keys, FD, 54, 860);
+  mg.font = `${ks}px ${FD}`; const kw = mg.measureText(keys).width + 80, kh = ks + 40;
+  const ky = cy0 + ch + 78;
+  mg.font = `bold 36px ${FB}`;
+  const blocks = r.cards.map((c, i) => ({ head: `${DATA.slots[i]} · ${c.name} (${c.key})`, lines: wrap(mg, r.lines[i], tw) }));
+  const bodyH = blocks.reduce((s, b) => s + 50 + b.lines.length * lh, 0) + 34 * 2;
+  const py = ky + kh / 2 + 44, ph = bodyH + 76;
+  const ly = py + ph + 34, lw = (pw - 2 * 24) / 3, lhh = 150;
+  const fy = ly + lhh + 80;
+  const Hc = Math.max(H, fy + 60);
+
+  // 2차: 그리기
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = Hc;
+  const g = cv.getContext('2d');
+  const bg = g.createLinearGradient(0, 0, 0, Hc); bg.addColorStop(0, '#2B1A4D'); bg.addColorStop(.45, '#1D1131'); bg.addColorStop(1, '#140A24');
+  g.fillStyle = bg; g.fillRect(0, 0, W, Hc);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 120; i++) { g.fillStyle = `rgba(255,${rnd() < .3 ? 231 : 255},${rnd() < .3 ? 160 : 255},${.3 + rnd() * .6})`; g.beginPath(); g.arc(rnd() * W, rnd() * Hc, rnd() < .12 ? 3 : 1.6, 0, 7); g.fill(); }
+  g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+
+  // 머리
+  g.fillStyle = '#F6C14A'; g.font = `36px ${FD}`; g.fillText('2027 정미년 · 붉은 양의 해', W / 2, 130);
+  g.font = `104px ${FD}`; g.fillStyle = '#4A1F2E'; g.fillText('신비한 타로', W / 2, 250 + 7); g.fillStyle = '#fff'; g.fillText('신비한 타로', W / 2, 250);
+  g.fillStyle = 'rgba(255,246,228,.85)'; g.font = `36px ${FB}`; g.fillText('타로냥이 봐준 나의 신년 운세', W / 2, 315);
+
+  // 카드 3장
+  imgs.forEach((im, i) => {
+    const x = x0 + i * (cw + gap), y = cy0 + (i === 1 ? -16 : 0);
+    g.save(); g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 28; g.shadowOffsetY = 12;
+    rr(g, x, y, cw, ch, 18); g.fillStyle = '#FFF6E4'; g.fill(); g.restore();
+    g.save(); rr(g, x, y, cw, ch, 18); g.clip(); g.drawImage(im, x, y, cw, ch); g.restore();
+    pill(g, DATA.slots[i], x + cw / 2, y - 34, 34);
+  });
+
+  // 키워드 띠
+  g.font = `${ks}px ${FD}`;
+  rr(g, (W - kw) / 2, ky - kh / 2, kw, kh, kh / 2);
+  const kg = g.createLinearGradient(0, ky - kh / 2, 0, ky + kh / 2); kg.addColorStop(0, '#FFD964'); kg.addColorStop(1, '#F6B73A');
+  g.fillStyle = kg; g.fill(); g.lineWidth = 6; g.strokeStyle = '#4A1F2E'; g.stroke();
+  g.fillStyle = '#4A1F2E'; g.textBaseline = 'middle'; g.fillText(keys, W / 2, ky + 2); g.textBaseline = 'alphabetic';
+
+  // 풀이 3개
+  rr(g, px, py, pw, ph, 36); g.fillStyle = '#FFF6E4'; g.fill(); g.lineWidth = 6; g.strokeStyle = '#4A1F2E'; g.stroke();
+  rr(g, px + 12, py + 12, pw - 24, ph - 24, 26); g.lineWidth = 5; g.strokeStyle = '#F6C14A'; g.stroke();
+  let yy = py + 38 + 36; g.textAlign = 'left';
+  blocks.forEach((b, i) => {
+    g.fillStyle = '#7A4BC4'; g.font = `38px ${FD}`; g.fillText(b.head, tx, yy); yy += 50;
+    g.fillStyle = '#4A1F2E'; g.font = `bold 36px ${FB}`;
+    b.lines.forEach(l => { g.fillText(l, tx, yy); yy += lh; });
+    if (i < 2) { yy += 34 - 10; g.strokeStyle = 'rgba(74,31,46,.18)'; g.lineWidth = 3; g.setLineDash([10, 10]); g.beginPath(); g.moveTo(tx, yy - 22); g.lineTo(tx + tw, yy - 22); g.stroke(); g.setLineDash([]); yy += 10; }
+  });
+  g.textAlign = 'center';
+
+  // 행운 3칸
+  [['행운의 아이템', r.item], ['행운의 색', r.color], ['행운의 숫자', String(r.num)]].forEach(([k, v], i) => {
+    const x = px + i * (lw + 24);
+    rr(g, x, ly, lw, lhh, 26); g.fillStyle = '#F3E6FF'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#4A1F2E'; g.stroke();
+    g.fillStyle = '#7A4BC4'; g.font = `bold 28px ${FB}`; g.fillText(k, x + lw / 2, ly + 52);
+    const s = fit(g, v, FD, 44, lw - 30); g.fillStyle = '#4A1F2E'; g.font = `${s}px ${FD}`; g.fillText(v, x + lw / 2, ly + 112);
+  });
+
+  // 꼬리말
+  g.fillStyle = 'rgba(255,246,228,.6)'; g.font = `30px ${FB}`; g.fillText('🐾 신비한 타로 · 타로냥', W / 2, fy);
+
+  return new Promise(res => cv.toBlob(res, 'image/png'));
+}
+
+// 폰 공유 창은 클릭 직후에 바로 열어야 해서, 이미지는 미리 만들어 둔다
+let file = null, url = '';
+const btn = $('save');
+(async () => {
+  // 한글 웹폰트는 글자 묶음별로 나눠 받으므로, 이미지에 쓸 글자를 미리 받아둔다 (안 그러면 일부 글자만 다른 글꼴로 그려진다)
+  const used = ['2027 정미년 · 붉은 양의 해 신비한 타로 타로냥이 봐준 나의 신년 운세 행운의 아이템 색 숫자 0123456789()',
+    DATA.slots.join(''), r.cards.map(c => c.name + c.key).join(''), r.lines.join(''), r.item, r.color].join('');
+  try { await Promise.race([Promise.all([document.fonts.load('40px Jua', used), document.fonts.load('36px "Gowun Dodum"', used), document.fonts.load('bold 36px "Gowun Dodum"', used)]), new Promise(res => setTimeout(res, 4000))]); } catch (e) {}
+  try {
+    const blob = await render();
+    file = new File([blob], `신비한타로_2027_${r.cards.map(c => c.no).join('-')}.png`, { type:'image/png' });
+    url = URL.createObjectURL(blob);
+    btn.disabled = false; btn.textContent = '이미지로 저장하기';
+  } catch (e) {
+    console.warn('저장용 이미지를 만들지 못함', e);
+    btn.textContent = '이 화면을 캡처해서 저장하라옹';
+  }
+})();
+function showPreview() { $('pvImg').src = url; $('preview').hidden = false; }
+btn.addEventListener('click', async () => {
+  if (!file) return;
+  if (navigator.canShare && navigator.canShare({ files:[file] })) {
+    try { await navigator.share({ files:[file], title:'신비한 타로 · 나의 2027 운세' }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a'); a.href = url; a.download = file.name; document.body.append(a); a.click(); a.remove();
+  showPreview();
+});
+$('pvClose').addEventListener('click', () => { $('preview').hidden = true; });
+})();
+</script>
+</body>
+</html>
